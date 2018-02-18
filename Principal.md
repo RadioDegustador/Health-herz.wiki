@@ -28,7 +28,7 @@ Inicialmente el producto se plantea como una herramienta que facilite el tratami
 
 ## Concepción artística
 
-![](http://es.tinypic.com/r/23h8t35/9)
+![](http://i65.tinypic.com/23h8t35.jpg)
 
 ### Referencias
 
