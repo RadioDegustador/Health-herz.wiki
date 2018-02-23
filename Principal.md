@@ -38,9 +38,9 @@ En la imagen anterior se puede ver el diagrama de flujo planteado para nuestro p
 
 * **Adquisición de la señal cardíaca:** Esta etapa se realiza mediante el amplificador de instrumentación AD620 que tiene a la entrada dos micrófonos _Electret_ en modo diferencial, el diseño del mismo se realizó en el proyecto final de la asigatura Electrónica Análoga II.
 
-* **Conversión análoga-digital de la señal:** En esta etapa se hará uso del conversor análogo-digital de 10 bits disponible en el microcontrolador _SAM3N_, disponible en la tarjeta embebida en la que se desarrollará el producto. 
+* **Conversión análoga-digital de la señal:** En esta etapa se hará uso del conversor análogo-digital de 10 bits disponible en el microcontrolador _SAM3N_, que está montado la tarjeta embebida en la que se desarrollará el producto. 
 
-* **Procesamiento digital de señal:** Esta etapa se realizará en el mocrocontrolador _SAM3N_, en esta se filtrará la señal recibida por los microfonos aplicando un filtro pasa banda entre 1Hz y 400Hz (frecuencias en las que se encontrará nuestra señal de interés), adicionalmente es necesario implementar un filtro rechaza-banda a 60Hz para eliminar el ruido proveniente de la red eléctrica.
+* **Procesamiento digital de señal:** Esta etapa se realizará en el microcontrolador _SAM3N_, en esta se filtrará la señal recibida por los microfonos aplicando un filtro pasa banda entre 1Hz y 400Hz (frecuencias en las que se encontrará nuestra señal de interés), adicionalmente es necesario implementar un filtro rechaza-banda a 60Hz para eliminar el ruido proveniente de la red eléctrica.
 
 * **Montar los datos en servidor local:** Esta etapa se realizara en el microprocesador _i.MX283_ disponible en la tarjeta embebida en la que se desarrollará el producto. Se creará un servidor python en la cual se graficará la señal cardíaca, ya filtrada, y adicionalmente se permitira guardarla en un archivo de texto plano según lo requiera el profesional de la salud para su posterior análisis. 
 
