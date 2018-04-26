@@ -25,6 +25,8 @@ Figura 2.Caracterización señal de salida en el dominio del tiempo
 Figura 4. PCB del circuito impreso
 
 ## Servidor Python:
-Se emplea un servidor python para poder mostrar la información del paciente, que será enviada por la llave WiFi.
+Se emplea un servidor python que usa un archivo html, para poder mostrar la información del paciente la cual será enviada por la llave WiFi.
 ### Página:
-![](file:///home/diana/Im%C3%A1genes/Captura%20de%20pantalla%20de%202018-04-25%2017-19-07.png)
+file:///home/diana/Im%C3%A1genes/Captura%20de%20pantalla%20de%202018-04-25%2017-19-07.png
+
+![pagina](file:///home/diana/Im%C3%A1genes/Captura%20de%20pantalla%20de%202018-04-25%2017-19-07.png)
