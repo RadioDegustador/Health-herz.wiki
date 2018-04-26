@@ -28,4 +28,4 @@ Figura 4. PCB del circuito impreso
 Se emplea un servidor python que usa un archivo html, para poder mostrar la información del paciente la cual será enviada por la llave WiFi.
 ### Página:
 
-![pagina](file:///home/diana/Im%C3%A1genes/Captura%20de%20pantalla%20de%202018-04-25%2017-19-07.png)
+![](http://i68.tinypic.com/2agsruu.png)
