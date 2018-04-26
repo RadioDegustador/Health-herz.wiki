@@ -1,0 +1,1 @@
+# Fonendoscopio análogo
