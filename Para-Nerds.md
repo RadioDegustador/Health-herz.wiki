@@ -23,3 +23,7 @@ Figura 2.Caracterización señal de salida en el dominio del tiempo
 ![](http://i64.tinypic.com/2mq3sw3.png)
 
 Figura 4. PCB del circuito impreso
+
+#Servidor Python
+Se emplea un servidor python para poder mostrar la información del paciente, que será enviada por la llave WiFi.
+![](file:///home/diana/Im%C3%A1genes/Captura%20de%20pantalla%20de%202018-04-25%2017-19-07.png)
