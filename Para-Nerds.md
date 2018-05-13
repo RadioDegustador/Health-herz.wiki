@@ -20,7 +20,7 @@ Figura 2.Caracterización señal de salida en el dominio del tiempo
 * Corriente de alimentación máxima:  100mA
 
 ### Esquemático
-![](http://i67.tinypic.com/2gv7xxh.jpg)
+![](http://i65.tinypic.com/mshzyd.jpg)
 
 Figura 3.  Esquemático circuito diseñado
 
