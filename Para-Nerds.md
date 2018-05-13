@@ -25,7 +25,7 @@ Figura 2.Caracterización señal de salida en el dominio del tiempo
 Figura 3.  Esquemático circuito diseñado
 
 ### PCB
-![](http://i64.tinypic.com/2mq3sw3.png)
+![](http://i64.tinypic.com/1629vgo.jpg)
 
 Figura 4. PCB del circuito impreso
 
