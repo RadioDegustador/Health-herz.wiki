@@ -46,6 +46,9 @@ En la imagen anterior se puede ver el diagrama de flujo planteado para nuestro p
 
 * **Visualización:** Está ultima etapa es en la que ratifica la flexibilidad de nuestro producto, ya que la visualización podra hacerse a través de cualquier dispositivo que cuente con un navegador web (Ej: computador, smartphone, etc).
 
+##Resultados
+![](https://bitbucket.org/repo/gkbknX5/images/4246960603-Screenshot_20180607-162045.png)
+
 ### Referencias
 
 [1] World Health Organization, A global brief on   hypertension.Publication date: April 2013.  Available at: https://goo.gl/DhwbkM
