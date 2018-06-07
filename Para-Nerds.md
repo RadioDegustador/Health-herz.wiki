@@ -42,3 +42,5 @@ Se emplea un servidor python que usa un archivo html, para poder mostrar la info
 Figura 5. Respuesta en frecuencia filtro pasabandas implementado en el microcontrolador SAM3S, con frecuencias de paso entre 20 Hz y 40 Hz.
 
 ![](http://i64.tinypic.com/9hma92.png)
+
+Figura 6. Muestra de filtrado implementado en **MATLAB**.
